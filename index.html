@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page HTML</title>
+    <style>
+        body {
+            background-color: #010f1b;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #1a344a;
+            color: white;
+            padding: 20px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: space-between;
+
+        }
+
+        footer {
+            background-color: #1a344a;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        main {
+            margin: 0 40px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            text-align: left;
+            font-weight: normal;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            margin-right: 30px;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            width: 800px;
+            height: 400px;
+            border-radius: 10px;
+        }
+
+        img.logo {
+            width: 30px;
+            height: 30px;
+            margin: 0;
+        }
+
+        h3 {
+            font-weight: 100;
+        }
+
+        .services {
+            display: flex;
+            margin-top: 20px;
+            gap: 20px;
+        }
+
+        .service {
+            padding: 20px;
+            background-color: #1a344a;
+            border-radius: 10px;
+            font-weight: normal;
+        }
+
+        button {
+            background-color: #3186d1;
+            color: rgb(3, 3, 3);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        p {
+            color: #dce4edb3;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img class="logo" src="logo.svg" alt="Logo">
+            <h3 style="font-size: 1.2em;">Blast</h3>
+        </div>
+        <nav>
+            <ul>
+                <a href="#">Accueil</a>
+                <a href="#">À propos</a>
+                <a href="#">Tarifs</a>
+                <a href="#">Services</a>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 style="margin-left: 30 px">Blue astro theme</h1>
+        <h2>Thème prêt à l'emploi conçu spécialement pour les sites web de business, marketing, SaaS et startups.</h2>
+        <div>
+            <img src="image.webp" alt="">
+        </div>
+        <div>
+            <h2>Services</h2>
+        </div>
+        <div class="services">
+            <div class="service">
+                <p>01</p>
+                <h2><b>Conception</b></h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit
+                    eaque,
+                    iste dolor cupiditate blanditiis ratione.</p>
+            </div>
+            <div class="service">
+                <p>02</p>
+                <h2><b>Développement</b></h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit
+                    eaque,
+                    iste dolor cupiditate blanditiis ratione.</p>
+            </div>
+            <div class="service">
+                <p>03</p>
+                <h2><b>Maintenance</b></h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit
+                    eaque,
+                    iste dolor cupiditate blanditiis ratione.</p>
+            </div>
+        </div>
+        <div>
+            <h2>Expertise</h2>
+        </div>
+        <div>
+            <h2 display="flex">A propos</h2>
+            <p style="padding-right: 200px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit
+                perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione. Lorem ipsum, dolor sit amet
+                consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate
+                blanditiis ratione. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit
+                perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione. Lorem ipsum, dolor sit amet
+                consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate.</p>
+        </div>
+        <button type="button">En savoir plus</button>
+        <div>
+            <h2 style="text-align: center">Ils nous font confiance</h2>
+        </div>
+        <section style="align-items: center;" class="services">
+            <div class="service">
+                <h2>Intech</h2>
+            </div>
+            <div class="service">
+                <h2>Dynamic</h2>
+            </div>
+            <div class="service">
+                <h2>Solvent</h2>
+            </div>
+            <div class="service">
+                <h2>Globex</h2>
+            </div>
+            <div class="service">
+                <h2>Acme corp</h2>
+            </div>
+            <div class="service">
+                <h2>Umbrella</h2>
+            </div>
+            </div>
+        </section>
+        <div class="service" style="padding: 30px 100px; margin-top: 100px; margin-bottom: 100px ;">
+            <h2 style="text-align: center">Travaillons ensemble</h2>
+            <p style="text-align: center; color: #dce4edb3;"> Nous serions ravis d'en apprendre plus sur vous, et ce que
+                nous pouvons
+                construire ensemble.</p>
+            <div style="display: flex; align-items: center; gap: 10px; justify-content: center; padding-top: 10px;">
+                <button type="button">Nous contacter</button>
+                <button type="button">Nos tarifs</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img class="logo" src="logo.svg" alt="Logo">
+            <h3 style="font-size: 1.2em;">Blast</h3>
+        </div>
+        <p>Tous droits réservés.</p>
+    </footer>
+</body>
+
+</html>
